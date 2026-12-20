@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Yomikata Japanese reader",
+    "description": "Renders yomikata fenced JSON replies as interactive Japanese reading cards: furigana, translations, grammar notes, and hover or tap glosses for every word."
+  }
+}

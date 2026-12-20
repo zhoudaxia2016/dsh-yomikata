@@ -1,0 +1,39 @@
+{
+  "name": "dsh-yomikata",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Renders yomikata fences as interactive Japanese reading cards with furigana, translations, and word lookup.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "styles.css",
+    "build-css.mjs",
+    "skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
